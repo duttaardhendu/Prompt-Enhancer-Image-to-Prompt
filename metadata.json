@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Enhancer & Image to Prompt",
+  "description": "An AI-powered application that refines rough, broken, or simple text inputs into professionally engineered prompts suitable for advanced language models. Just type your idea, and let the AI craft the perfect prompt for you.",
+  "requestFramePermissions": []
+}
